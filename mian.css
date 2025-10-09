@@ -38,14 +38,19 @@ a{
  font-size: 30px;
 }
 .p2{
+    padding-left: 40px;
     font-size: 20px;
-    color: #ccc;
+    color: #585858;
+}
+.buton{
+    padding-left: 70px;
 }
 .b1 {
    width: 100px;
    height: 30px;
    color: white;
-   border: blue;
+  background-color: lightblue;
+  border: 2px solid lightblue;
 }
 .b2 {
    width: 100px;
